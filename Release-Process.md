@@ -11,5 +11,3 @@
 6. Push the new tag to GitHub: `git push origin 1.0.0`.
 
 7. [Browse to Actions](https://github.com/pantheon-systems/pantheon-wordpress-edge-integrations/actions) where you can see a GitHub Actions workflow has kicked off. This will create a release automatically with the build files and source code attached.
-
-7. After pushing a new tag, Github Actions will create a new release and tag containing the build files and source code.
