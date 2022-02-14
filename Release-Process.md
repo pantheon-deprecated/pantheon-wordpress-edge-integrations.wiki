@@ -2,11 +2,11 @@
 
 2. Confirm that all PRs intended for the release have been merged into the `main` branch.
 
-3. On your local machine, move into the plugin's root directory and check out the `main` branch. Update the branch by using git pull to ensure it is up to date.
+3. On your local machine, move into the plugin's root directory and check out the `main` branch. Update the branch by using `git pull` to ensure it is up to date.
 
 4. Fetch the tags from the remote repo: `git fetch --all --tags`
 
-5. This plugin uses [semantic versioning](https://semver.org/#summary). Create your new tag locally using the format `major.minor.patch`, e.g. `git tag 1.0.0`.
+5. This plugin uses [semantic versioning](https://semver.org/#summary), so create your new tag locally using the format `major.minor.patch`, e.g. `git tag 1.0.0`.
 
 6. Push the new tag to GitHub: `git push origin 1.0.0`.
 
