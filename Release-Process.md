@@ -1,5 +1,3 @@
-If any of these steps should fail, abort the release-cutting process.
-
 1. For major or minor version releases, alert the current product owner that there will be a WordPress Edge Integration plugin release and gain their approval. Patch releases can be shipped as soon as Engineering is satisfied.
 
 2. Confirm that all PRs intended for the release have been merged into the `main` branch.
